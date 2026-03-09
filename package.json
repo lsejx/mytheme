@@ -1,0 +1,39 @@
+{
+	"name": "mytheme",
+	"displayName": "MyTheme",
+	"description": "description",
+	"version": "0.0.1",
+	"engines": {
+		"vscode": "^1.61.0"
+	},
+	"categories": [
+		"Themes"
+	],
+	"contributes": {
+		"themes": [
+			{
+				"label": "unknown_22",
+				"uiTheme": "vs-dark",
+				"path": "./themes/unknown_22.json"
+			},
+			{
+				"label": "unknown_22_light",
+				"uiTheme": "vs-dark",
+				"path": "./themes/unknown_22_light.json"
+			},
+			{
+				"label": "unknown_light",
+				"uiTheme": "vs",
+				"path": "./themes/light.json"
+			},
+			{
+				"label": "unknown_light_light",
+				"uiTheme": "vs",
+				"path": "./themes/light_light.json"
+			}
+		]
+	},
+	"__metadata": {
+		"size": 102564
+	}
+}
